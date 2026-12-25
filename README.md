@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there, I'm Puneet..! 👋
 
-<!--
-**Puneet-2220/Puneet-2220** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Final-Year AI & Data Science Student** at **Rajasthan Technical University**, focused on turning raw data into practical Machine Learning applications and actionable insights.
 
-Here are some ideas to get you started:
+### Featured Project
+- **[Telco Customer Churn Prediction App](https://github.com/Puneet-2220/Customer-Churn-App)** — End-to-end ML web app built with **XGBoost, Scikit-learn, SHAP & Streamlit** to predict customer churn and suggest retention strategies.  
+  👉 **[Live Demo](https://customer-churn-app-9turti68mlsgogq4bnddpp.streamlit.app/)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack & Tools
+- **Languages:** Python, R, SQL
+- **ML & Data Science:** Scikit-learn, XGBoost, Pandas, NumPy, SHAP
+- **Data Analysis & Visualization:** Excel (Data Modeling, CAGR, Conditional Formatting), Tableau
+- **Deployment & Tools:** Streamlit, Git, GitHub, Google Colab
+
+### Let's Connect
+- **GitHub:** [Puneet-2220](https://github.com/Puneet-2220)
+- **Open to:** Data Analyst, Junior Python & ML Internship/Full-time roles
