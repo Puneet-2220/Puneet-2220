@@ -2,7 +2,7 @@
 
 I'm a **Final-Year AI & Data Science Student** at **Rajasthan Technical University**, focused on turning raw data into practical Machine Learning applications, Computer Vision models, and actionable insights.
 
-### 🚀 Featured Projects
+### Featured Projects
 - **[Deepfake Face Detection (EfficientNet-B0 + Grad-CAM)](https://github.com/Puneet-2220/Deepfake-Detection-App)** — Deep Learning & Computer Vision web app built with **PyTorch, `timm` (EfficientNet-B0), Grad-CAM & Streamlit** to classify real vs. AI-generated faces with visual attention heatmaps.  
   👉 **[Live Demo](https://deepfake-detection-app-oz92hq3zjurbrq9wqtzugb.streamlit.app/)**
 
