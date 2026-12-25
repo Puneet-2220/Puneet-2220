@@ -1,10 +1,10 @@
-# Hi there, I'm Puneet..! 👋
+# Hi, I'm Puneet 👋
 
-I'm a **Final-Year AI & Data Science Student** at **Rajasthan Technical University**, focused on turning raw data into practical Machine Learning applications, Computer Vision models, and actionable insights.
+**Final-Year AI & Data Science Student** at **Rajasthan Technical University**, building practical Machine Learning apps, Computer Vision models, and Data Analytics dashboards.
 
 ### Featured Projects
-- **[Deepfake Face Detection (EfficientNet-B0 + Grad-CAM)](https://github.com/Puneet-2220/Deepfake-Detection-App)** — Deep Learning & Computer Vision web app built with **PyTorch, `timm` (EfficientNet-B0), Grad-CAM & Streamlit** to classify real vs. AI-generated faces with visual attention heatmaps.  
-  👉 **[Live Demo](https://deepfake-detection-app-oz92hq3zjurbrq9wqtzugb.streamlit.app/)**
+- **[Deepfake Face Detection (EfficientNet-B0 + Grad-CAM)](https://github.com/Puneet-2220/Deepfake-Detection-App)** — Deep Learning & Computer Vision web app built with **PyTorch, `timm` (EfficientNet-B0), Grad-CAM, Hugging Face Hub & Streamlit** to classify real vs. AI-generated faces with visual attention heatmaps.  
+  👉 **[Live Demo](https://deepfake-detection-app-oz92hq3zjurbrq9wqtzugb.streamlit.app/)** | 🤗 **[Model Weights](https://huggingface.co/TechPuneet2220/deepfake-face-detection)**
 
 - **[Telco Customer Churn Prediction App](https://github.com/Puneet-2220/Customer-Churn-App)** — End-to-end ML web app built with **XGBoost, Scikit-learn, SHAP & Streamlit** to predict customer churn and suggest retention strategies.  
   👉 **[Live Demo](https://customer-churn-app-9turti68mlsgogq4bnddpp.streamlit.app/)**
@@ -16,8 +16,9 @@ I'm a **Final-Year AI & Data Science Student** at **Rajasthan Technical Universi
 - **Languages:** Python, SQL
 - **ML & Deep Learning:** PyTorch, `timm`, Scikit-learn, XGBoost, SHAP, Grad-CAM
 - **Data Analysis & Visualization:** Pandas, NumPy, Excel (Data Modeling, CAGR, Conditional Formatting), Tableau, Plotly
-- **Deployment & Tools:** Streamlit, Git, GitHub, Google Colab
+- **Deployment & Tools:** Streamlit, Hugging Face Hub, Git, GitHub, Google Colab
 
-### Let's Connect
+### Links
 - **GitHub:** [Puneet-2220](https://github.com/Puneet-2220)
-- **Open to:** Data Analyst, Junior Python & ML/AI Internship/Full-time roles
+- **Hugging Face:** [TechPuneet2220](https://huggingface.co/TechPuneet2220)
+- **LinkedIn:** [mr-puneet](https://www.linkedin.com/in/mr-puneet-51a6bb220/)
