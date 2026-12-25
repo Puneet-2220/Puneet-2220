@@ -1,4 +1,4 @@
-# Hi there, I'm Puneet Sharma! 👋
+# Hi there, I'm Puneet..! 👋
 
 I'm a **Final-Year AI & Data Science Student** at **Rajasthan Technical University**, focused on turning raw data into practical Machine Learning applications, Computer Vision models, and actionable insights.
 
