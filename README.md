@@ -12,4 +12,17 @@
 - **[Telco Customer Churn Prediction App](https://github.com/Puneet-2220/Customer-Churn-App)** — End-to-end ML web app built with **XGBoost, Scikit-learn, SHAP & Streamlit** to predict customer churn and suggest retention strategies.  
   👉 **[Live Demo](https://customer-churn-app-9turti68mlsgogq4bnddpp.streamlit.app/)**
 
-- **[E-Commerce Sales & Profit Analytics Dashboard](https://github.com/Puneet-2220/Sales-Analytics-Dashboard)** — Interactive business analytics dashboard built with **Python
+- **[E-Commerce Sales & Profit Analytics Dashboard](https://github.com/Puneet-2220/Sales-Analytics-Dashboard)** — Interactive business analytics dashboard built with **Python, Pandas, Plotly & Streamlit** to track revenue, profit margins, regional performance, and discount-driven losses.  
+  👉 **[Live Demo](https://sales-analytics-dashboard-tonpmwroqduqumlwpgobbg.streamlit.app/)**
+
+### Tech Stack & Tools
+- **Languages:** Python, SQL
+- **Generative AI & RAG:** LangChain, FAISS, Sentence-Transformers, Google Gemini API, `pypdf`
+- **ML & Deep Learning:** PyTorch, `timm`, Scikit-learn, XGBoost, SHAP, Grad-CAM
+- **Data Analysis & Visualization:** Pandas, NumPy, Excel (Data Modeling, CAGR, Conditional Formatting), Tableau, Plotly
+- **Deployment & Tools:** Streamlit, Streamlit Cloud, Hugging Face Hub, Git, GitHub, Google Colab
+
+### Links
+- **GitHub:** [Puneet-2220](https://github.com/Puneet-2220)
+- **Hugging Face:** [TechPuneet2220](https://huggingface.co/TechPuneet2220)
+- **LinkedIn:** [mr-puneet](https://www.linkedin.com/in/mr-puneet-51a6bb220/)
