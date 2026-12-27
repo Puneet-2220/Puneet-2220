@@ -8,16 +8,17 @@ Final-Year AI & Data Science Student at **Rajasthan Technical University**, buil
   👉 [**Live Demo**](https://ai-agent-k4cs5olqpgjh2of8zvqu8w.streamlit.app)
 
 * **RAG PDF Assistant (Chat with PDF)** — End-to-end Retrieval-Augmented Generation (RAG) web app built with **LangChain, FAISS, Sentence-Transformers (`all-MiniLM-L6-v2`), Google Gemini API & Streamlit** to upload PDFs and ask context-grounded questions with expandable source-chunk previews.  
-  👉 Live Demo
+  👉 [**Live Demo**](https://rag-pdf-assistant-m4tde3pyww5q38jrxatesg.streamlit.app/)
 
 * **Deepfake Face Detection (EfficientNet-B0 + Grad-CAM)** — Deep Learning & Computer Vision web app built with **PyTorch, `timm` (EfficientNet-B0), Grad-CAM, Hugging Face Hub & Streamlit** to classify real vs. AI-generated faces with visual attention heatmaps.  
-  👉 Live Demo | 🤗 Model Weights
+  👉 [**Live Demo**](https://deepfake-detection-app-oz92hq3zjurbrq9wqtzugb.streamlit.app/) 
+  🤗 [**Model Weights**](https://huggingface.co/TechPuneet2220/deepfake-face-detection)
 
 * **Telco Customer Churn Prediction App** — End-to-end ML web app built with **XGBoost, Scikit-learn, SHAP & Streamlit** to predict customer churn and suggest retention strategies.  
-  👉 Live Demo
+  👉 [**Live Demo**](https://customer-churn-app-9turti68mlsgogq4bnddpp.streamlit.app/)
 
 * **E-Commerce Sales & Profit Analytics Dashboard** — Interactive business analytics dashboard built with **Python, Pandas, Plotly & Streamlit** to track revenue, profit margins, regional performance, and discount-driven losses.  
-  👉 Live Demo
+  👉 [**Live Demo**](https://sales-analytics-dashboard-tonpmwroqduqumlwpgobbg.streamlit.app/)
 
 ### Tech Stack & Tools
 
@@ -31,4 +32,4 @@ Final-Year AI & Data Science Student at **Rajasthan Technical University**, buil
 
 * **GitHub:** [Puneet-2220](https://github.com/Puneet-2220)
 * **Hugging Face:** [TechPuneet2220](https://huggingface.co/TechPuneet2220)
-* **LinkedIn:** [mr-puneet](https://www.linkedin.com/in/mr-puneet)
+* **LinkedIn:** [Mr-Puneet](https://www.linkedin.com/in/mr-puneet)
