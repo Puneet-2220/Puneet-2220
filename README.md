@@ -32,4 +32,4 @@ Final-Year AI & Data Science Student at **Rajasthan Technical University**, buil
 
 * **GitHub:** [Puneet-2220](https://github.com/Puneet-2220)
 * **Hugging Face:** [TechPuneet2220](https://huggingface.co/TechPuneet2220)
-* **LinkedIn:** [Mr-Puneet](https://www.linkedin.com/in/mr-puneet)
+* **LinkedIn:** [Mr-Puneet](https://www.linkedin.com/in/mr-puneet-51a6bb220/)
