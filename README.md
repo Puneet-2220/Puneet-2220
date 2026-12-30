@@ -2,6 +2,8 @@
 
 **Final-Year AI & Data Science Student** at **Rajasthan Technical University**, building practical Generative AI (RAG & AI Agents), Machine Learning systems, Computer Vision models, and Data Analytics dashboards.
 
+> **Code. Create. Learn. Repeat.**
+
 ### Featured Projects
 - **[RAG PDF Assistant (Chat with PDF)](https://github.com/Puneet-2220/RAG-PDF-Assistant)** — End-to-end Retrieval-Augmented Generation (RAG) web app built with **LangChain, FAISS, Sentence-Transformers (`all-MiniLM-L6-v2`), Google Gemini API & Streamlit** to upload PDFs and ask context-grounded questions with expandable source-chunk previews.  
   👉 **[Live Demo](https://rag-pdf-assistant-m4tde3pyww5q38jrxatesg.streamlit.app/)**
