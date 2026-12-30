@@ -1,34 +1,31 @@
-# Puneet
+# Hi, I'm Puneet 👋
 
-Building Generative AI apps (RAG, tool-calling agents), machine learning pipelines, computer vision models, and analytics dashboards with Python and Streamlit.
+**Final-Year AI & Data Science Student** at **Rajasthan Technical University**, building practical Generative AI (RAG & AI Agents), Machine Learning systems, Computer Vision models, and Data Analytics dashboards.
 
-## Projects
+### Featured Projects
+- **[RAG PDF Assistant (Chat with PDF)](https://github.com/Puneet-2220/RAG-PDF-Assistant)** — End-to-end Retrieval-Augmented Generation (RAG) web app built with **LangChain, FAISS, Sentence-Transformers (`all-MiniLM-L6-v2`), Google Gemini API & Streamlit** to upload PDFs and ask context-grounded questions with expandable source-chunk previews.  
+  👉 **[Live Demo](https://rag-pdf-assistant-m4tde3pyww5q38jrxatesg.streamlit.app/)**
 
-- **[AI-Agent](https://github.com/Puneet-2220/AI-Agent)** — Multimodal assistant using the Gemini API (`google-genai`), `gTTS`, and Streamlit with dual-model switching (`gemini-3.5-flash-lite`, `gemini-4-hydrogen`), voice/image/PDF input, and live tool calling.  
-  [Live Demo](https://ai-agent-k4cs5olqpgjh2of8zvqu8w.streamlit.app)
+- **[Deepfake Face Detection (EfficientNet-B0 + Grad-CAM)](https://github.com/Puneet-2220/Deepfake-Detection-App)** — Deep Learning & Computer Vision web app built with **PyTorch, `timm` (EfficientNet-B0), Grad-CAM, Hugging Face Hub & Streamlit** to classify real vs. AI-generated faces with visual attention heatmaps.  
+  👉 **[Live Demo](https://deepfake-detection-app-oz92hq3zjurbrq9wqtzugb.streamlit.app/)** | 🤗 **[Model Weights](https://huggingface.co/TechPuneet2220/deepfake-face-detection)**
 
-- **[RAG PDF Assistant](https://github.com/Puneet-2220/RAG-PDF-Assistant)** — Document Q&A app using `pypdf`, `langchain-text-splitters`, FAISS, `all-MiniLM-L6-v2`, Gemini (`gemini-3.5-flash-lite`), and Streamlit with expandable source chunks.  
-  [Live Demo](https://rag-pdf-assistant-m4tde3pyww5q38jrxatesg.streamlit.app/)
+- **[AI-Agent (Multimodal Personal AI Assistant)](https://github.com/Puneet-2220/AI-Agent)** — Deployed multimodal assistant built with **Python, Gemini API (`google-genai`), gTTS & Streamlit** featuring dual-model switching (`gemini-3.5-flash-lite` vs. `gemini-4-hydrogen`), voice/image/PDF support, and live tool calling.  
+  👉 **[Live Demo](https://ai-agent-k4cs5olqpgjh2of8zvqu8w.streamlit.app)**
 
-- **[Deepfake Face Detection](https://github.com/Puneet-2220/Deepfake-Detection-App)** — Face classifier using PyTorch, `timm` (`efficientnet_b0`), Grad-CAM (`conv_head`), Hugging Face Hub, and Streamlit with borderline score checks.  
-  [Live Demo](https://deepfake-detection-app-oz92hq3zjurbrq9wqtzugb.streamlit.app/) | [Model Weights](https://huggingface.co/TechPuneet2220/deepfake-face-detection)
+- **[Telco Customer Churn Prediction App](https://github.com/Puneet-2220/Customer-Churn-App)** — End-to-end ML web app built with **XGBoost, Scikit-learn, SHAP & Streamlit** to predict customer churn and suggest retention strategies.  
+  👉 **[Live Demo](https://customer-churn-app-9turti68mlsgogq4bnddpp.streamlit.app/)**
 
-- **[Customer Churn Prediction](https://github.com/Puneet-2220/Customer-Churn-App)** — Telecom churn classifier using a serialized Scikit-learn + XGBoost pipeline, SHAP explanations, and Streamlit.  
-  [Live Demo](https://customer-churn-app-9turti68mlsgogq4bnddpp.streamlit.app/)
+- **[E-Commerce Sales & Profit Analytics Dashboard](https://github.com/Puneet-2220/Sales-Analytics-Dashboard)** — Interactive business analytics dashboard built with **Python, Pandas, Plotly & Streamlit** to track revenue, profit margins, regional performance, and discount-driven losses.  
+  👉 **[Live Demo](https://sales-analytics-dashboard-tonpmwroqduqumlwpgobbg.streamlit.app/)**
 
-- **[E-Commerce Sales & Profit Analytics Dashboard](https://github.com/Puneet-2220/Sales-Analytics-Dashboard)** — Business analytics dashboard using Pandas, NumPy, Plotly Express, and Streamlit to track revenue, margins, regional share, and discount-linked losses.  
-  [Live Demo](https://sales-analytics-dashboard-tonpmwroqduqumlwpgobbg.streamlit.app/)
-
-## Stack
-
+### Tech Stack & Tools
 - **Languages:** Python, SQL
-- **GenAI & RAG:** LangChain, FAISS, Sentence-Transformers, Gemini API (`google-genai`), Function Calling, `gTTS`, `pypdf`
-- **ML & CV:** PyTorch, `timm`, Scikit-learn, XGBoost, SHAP, Grad-CAM
-- **Data & BI:** Pandas, NumPy, Excel, Tableau, Plotly
-- **Tools:** Streamlit, Streamlit Cloud, Hugging Face Hub, Git, GitHub, Google Colab
+- **Generative AI, RAG & Agents:** LangChain, FAISS, Sentence-Transformers, Google Gemini API (`google-genai`), Function Calling, `gTTS`, `pypdf`
+- **ML & Deep Learning:** PyTorch, `timm`, Scikit-learn, XGBoost, SHAP, Grad-CAM
+- **Data Analysis & Visualization:** Pandas, NumPy, Excel (Data Modeling, CAGR, Conditional Formatting), Tableau, Plotly
+- **Deployment & Tools:** Streamlit, Streamlit Cloud, Hugging Face Hub, Git, GitHub, Google Colab
 
-## Links
-
-- GitHub: [Puneet-2220](https://github.com/Puneet-2220)
-- LinkedIn: [Mr-Puneet](https://www.linkedin.com/in/mr-puneet-51a6bb220/)
-- Hugging Face: [TechPuneet2220](https://huggingface.co/TechPuneet2220)
+### Links
+- **GitHub:** [Puneet-2220](https://github.com/Puneet-2220)
+- **Hugging Face:** [TechPuneet2220](https://huggingface.co/TechPuneet2220)
+- **LinkedIn:** [mr-puneet](https://www.linkedin.com/in/mr-puneet-51a6bb220/)
